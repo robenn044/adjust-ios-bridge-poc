@@ -10,7 +10,7 @@ on:
     branches: [main]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   simulator:
@@ -57,7 +57,9 @@ jobs:
           FLAG=""; [ "${{ matrix.scenario }}" = "control" ] && FLAG="--control"
           nohup python3 server/attacker_server.py --cert tls/leaf.pem --key tls/leaf.key --port 8443 \
             --log evidence/attacker_requests.jsonl $FLAG > evidence/attacker_server_stdout.log 2>&1 &
-          sleep 2; curl -sk https://127.0.0.1:8443/pagelog?m=selftest -o /dev/null -w "%{http_code}\n"
+          for i in $(seq 1 20); do curl -sk https://127.0.0.1:8443/pagelog?m=selftest -o /dev/null -w "%{http_code}\n" && break; sleep 1; done
+          cat evidence/attacker_server_stdout.log; openssl version; python3 --version
+          curl -sk https://127.0.0.1:8443/pagelog?m=selftest -o /dev/null
       - name: Record video and device log, run the user flow
         run: |
           TEST=testUserFlow; [ "${{ matrix.scenario }}" = "attack-optout" ] && TEST=testOptedOutUserFlow
@@ -86,6 +88,23 @@ jobs:
           print(json.dumps(out,indent=1))
           PY
           grep -i "Open deep link\|Unable to open deep link\|Adjust\]" evidence/device.log | head -80 > evidence/device_adjust_excerpt.log || true
+      - name: Print evidence to log
+        if: always()
+        run: |
+          echo "=== summary.json"; cat evidence/summary.json || true
+          echo "=== attacker_server_stdout.log"; cat evidence/attacker_server_stdout.log || true
+          echo "=== device_adjust_excerpt.log"; head -150 evidence/device_adjust_excerpt.log || true
+      - name: Publish evidence to branch
+        if: always()
+        run: |
+          rm -rf evidence/result.xcresult
+          B=evidence-${{ matrix.scenario }}
+          git config user.name "poc-ci"; git config user.email "poc-ci@users.noreply.github.com"
+          git checkout --orphan $B
+          git rm -rq --cached . || true
+          git add -f evidence
+          git commit -qm "evidence ${{ matrix.scenario }} run ${{ github.run_id }}"
+          git push -f origin $B
       - uses: actions/upload-artifact@v4
         if: always()
         with:
