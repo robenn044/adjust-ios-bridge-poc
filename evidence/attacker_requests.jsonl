@@ -1,0 +1,1 @@
+{"t": "2026-12-10T21:00:05", "method": "GET", "path": "/pagelog?m=selftest", "headers": {"Host": "127.0.0.1:8443", "User-Agent": "curl/8.7.1", "Accept": "*/*"}, "body": null}

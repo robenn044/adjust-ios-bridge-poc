@@ -1,0 +1,9 @@
+[
+ {
+  "t": "2026-12-10T21:00:05",
+  "method": "GET",
+  "path": "/pagelog?m=selftest",
+  "has_authorization_header": false,
+  "fields": {}
+ }
+]
