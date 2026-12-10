@@ -15,12 +15,17 @@
 - (void)viewDidLoad {
     [super viewDidLoad];
     self.title = @"ShopApp";
-    self.navigationItem.rightBarButtonItem =
-        [[UIBarButtonItem alloc] initWithTitle:@"Buy Premium"
-                                         style:UIBarButtonItemStylePlain
-                                        target:self
-                                        action:@selector(buyPremium)];
-    self.navigationItem.rightBarButtonItem.accessibilityIdentifier = @"buyPremium";
+    UIBarButtonItem *buy = [[UIBarButtonItem alloc] initWithTitle:@"Buy"
+                                                            style:UIBarButtonItemStylePlain
+                                                           target:self
+                                                           action:@selector(buyPremium)];
+    buy.accessibilityIdentifier = @"buyPremium";
+    UIBarButtonItem *restore = [[UIBarButtonItem alloc] initWithTitle:@"Restore"
+                                                                style:UIBarButtonItemStylePlain
+                                                               target:self
+                                                               action:@selector(restorePurchase)];
+    restore.accessibilityIdentifier = @"restorePurchase";
+    self.navigationItem.rightBarButtonItems = @[buy, restore];
 
     self.webView = [[WKWebView alloc] initWithFrame:self.view.bounds];
     self.webView.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
@@ -64,6 +69,21 @@
 }
 - (void)webView:(WKWebView *)webView didFailNavigation:(WKNavigation *)navigation withError:(NSError *)error {
     NSLog(@"[ShopApp] nav fail %@ %@", webView.URL, error);
+}
+
+// Example of an app that relies on Adjust purchase verification before granting an entitlement
+// (Adjust markets this feature for exactly that). Dummy transaction: Apple never issued it.
+- (void)restorePurchase {
+    ADJAppStorePurchase *purchase = [[ADJAppStorePurchase alloc] initWithTransactionId:@"2000000999999999"
+                                                                             productId:@"premium_unlock"];
+    [Adjust verifyAppStorePurchase:purchase withCompletionHandler:^(ADJPurchaseVerificationResult *result) {
+        NSLog(@"[ShopApp] purchase verification: status=%@ code=%d message=%@",
+              result.verificationStatus, result.code, result.message);
+        dispatch_async(dispatch_get_main_queue(), ^{
+            BOOL ok = [result.verificationStatus isEqualToString:@"verified"];
+            self.title = ok ? @"PREMIUM UNLOCKED" : @"Not verified";
+        });
+    }];
 }
 
 - (void)webView:(WKWebView *)webView runJavaScriptAlertPanelWithMessage:(NSString *)message

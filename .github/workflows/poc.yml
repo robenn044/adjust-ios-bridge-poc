@@ -8,6 +8,7 @@ on:
         default: "https://127.0.0.1:8443/partner.html"
   push:
     branches: [main]
+    paths-ignore: ['android-fbmq/**', '.github/workflows/android-fbmq.yml']
 
 permissions:
   contents: write
@@ -19,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        scenario: [control, attack, attack-optout]
+        scenario: [control, attack, attack-optout, attack-relaunch]
     steps:
       - uses: actions/checkout@v4
       - name: Tools
@@ -35,40 +36,36 @@ jobs:
             for s in app analytics consent gdpr subscription ssrv; do echo "0.0.0.0 $s.$d" | sudo tee -a /etc/hosts >/dev/null; done
           done
           tail -5 /etc/hosts
-      - name: Make attacker TLS cert (CA + leaf for 127.0.0.1)
-        run: |
-          mkdir -p tls && cd tls
-          openssl req -x509 -newkey rsa:2048 -nodes -days 3 -subj "/CN=PoC Attacker CA" -keyout ca.key -out ca.pem \
-            -addext "basicConstraints=critical,CA:TRUE" -addext "keyUsage=critical,keyCertSign,cRLSign"
-          openssl req -newkey rsa:2048 -nodes -subj "/CN=127.0.0.1" -keyout leaf.key -out leaf.csr
-          printf "subjectAltName=IP:127.0.0.1,DNS:localhost\nextendedKeyUsage=serverAuth\n" > ext.cnf
-          openssl x509 -req -in leaf.csr -CA ca.pem -CAkey ca.key -CAcreateserial -days 3 -out leaf.pem -extfile ext.cnf
-      - name: Boot simulator and trust attacker CA
+      - name: Boot simulator
         run: |
           UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];print([x['udid'] for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone')][-1])")
           echo "UDID=$UDID" >> $GITHUB_ENV
           xcrun simctl erase $UDID
           xcrun simctl boot $UDID
           xcrun simctl bootstatus $UDID -b
-          xcrun simctl keychain $UDID add-root-cert tls/ca.pem
-      - name: Start attacker server
+      - name: Start attacker server behind a public HTTPS origin (publicly trusted cert, no device trust changes)
         run: |
+          brew install cloudflared
           mkdir -p evidence
           FLAG=""; [ "${{ matrix.scenario }}" = "control" ] && FLAG="--control"
-          nohup python3 server/attacker_server.py --cert tls/leaf.pem --key tls/leaf.key --port 8443 \
-            --log evidence/attacker_requests.jsonl $FLAG > evidence/attacker_server_stdout.log 2>&1 &
-          for i in $(seq 1 20); do curl -sk https://127.0.0.1:8443/pagelog?m=selftest -o /dev/null -w "%{http_code}\n" && break; sleep 1; done
-          cat evidence/attacker_server_stdout.log; openssl version; python3 --version
-          curl -sk https://127.0.0.1:8443/pagelog?m=selftest -o /dev/null
+          nohup python3 server/attacker_server.py --port 8080 --log evidence/attacker_requests.jsonl $FLAG \
+            > evidence/attacker_server_stdout.log 2>&1 &
+          nohup cloudflared tunnel --no-autoupdate --url http://127.0.0.1:8080 > /tmp/cf.log 2>&1 &
+          for i in $(seq 1 60); do URL=$(grep -o 'https://[a-z0-9-]*\.trycloudflare\.com' /tmp/cf.log | head -1); [ -n "$URL" ] && break; sleep 2; done
+          echo "ATTACKER_ORIGIN=$URL" >> $GITHUB_ENV
+          echo "attacker origin: $URL"
+          for i in $(seq 1 30); do curl -s -o /dev/null -w "%{http_code}\n" "$URL/pagelog?m=selftest" | grep -q 204 && break; sleep 3; done
+          curl -s "$URL/partner.html" | head -3
       - name: Record video and device log, run the user flow
         run: |
           TEST=testUserFlow; [ "${{ matrix.scenario }}" = "attack-optout" ] && TEST=testOptedOutUserFlow
+          [ "${{ matrix.scenario }}" = "attack-relaunch" ] && TEST=testAttackThenRelaunch
           xcrun simctl io $UDID recordVideo --codec=h264 evidence/screen.mp4 & VPID=$!
           xcrun simctl spawn $UDID log stream --level debug --style compact \
             --predicate 'process == "ShopApp" OR process == "MobileSafari" OR process CONTAINS "WebKit"' > evidence/device.log 2>&1 & LPID=$!
           set +e
           xcodebuild test -project BridgePoC.xcodeproj -scheme ShopApp \
-            -destination "id=$UDID" -only-testing:ShopAppUITests/ShopAppUITests/$TEST \
+            -destination "id=$UDID" PARTNER_URL="$ATTACKER_ORIGIN/partner.html" -only-testing:ShopAppUITests/ShopAppUITests/$TEST \
             -resultBundlePath evidence/result.xcresult | tee evidence/xcodebuild.log | tail -40
           RC=$?
           kill -INT $VPID; sleep 3; kill $LPID
@@ -82,12 +79,12 @@ jobs:
           out=[]
           for r in rows:
               b=r.get('body') if isinstance(r.get('body'),dict) else {}
-              keep={k:b.get(k) for k in ['app_token','environment','event_token','revenue','currency','callback_params','transaction_id','idfv','idfa','ios_uuid','primary_dedupe_token','tracking_enabled','created_at'] if k in b}
+              keep={k:b.get(k) for k in ['app_token','environment','event_token','revenue','currency','callback_params','transaction_id','product_id','idfv','idfa','ios_uuid','primary_dedupe_token','tracking_enabled','session_count','created_at'] if k in b}
               out.append({'t':r['t'],'method':r['method'],'path':r['path'],'has_authorization_header':'Authorization' in r['headers'] or 'authorization' in r['headers'],'fields':keep})
           open('evidence/summary.json','w').write(json.dumps(out,indent=1))
           print(json.dumps(out,indent=1))
           PY
-          grep -i "Open deep link\|Unable to open deep link\|Adjust\]\|\[ShopApp\]\|NSURLErrorDomain\|trust" evidence/device.log | head -80 > evidence/device_adjust_excerpt.log || true
+          grep -i "Open deep link\|Unable to open deep link\|Adjust\]\|\[ShopApp\]\|NSURLErrorDomain\|trust" evidence/device.log | head -400 > evidence/device_adjust_excerpt.log || true
       - name: Print evidence to log
         if: always()
         run: |

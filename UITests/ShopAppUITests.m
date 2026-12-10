@@ -25,11 +25,26 @@
     XCUIElement *buy = app.navigationBars.buttons[@"buyPremium"];
     XCTAssertTrue([buy waitForExistenceWithTimeout:10]);
     [buy tap];
-    sleep(10); // allow the native event package to be sent
+    sleep(8); // allow the native event package to be sent
+
+    XCUIElement *restore = app.navigationBars.buttons[@"restorePurchase"];
+    [restore tap];
+    sleep(10); // native purchase verification round trip
 }
 
 - (void)testUserFlow {
     [self runFlowWithArgs:@[]];
+}
+
+- (void)testAttackThenRelaunch {
+    [self runFlowWithArgs:@[]];
+    XCUIApplication *app = [[XCUIApplication alloc] init];
+    [app terminate];
+    sleep(2);
+    [app launch];          // fresh process: the in-memory test override is gone
+    sleep(10);
+    [app.navigationBars.buttons[@"buyPremium"] tap];
+    sleep(15);             // does the native event still reach the attacker?
 }
 
 - (void)testOptedOutUserFlow {
