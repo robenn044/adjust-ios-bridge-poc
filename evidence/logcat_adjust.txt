@@ -1,0 +1,701 @@
+12-10 20:13:43.702  3079  3079 I Adjust  : AdjustBridgeInstance fbApplicationId: 308873563017393
+12-10 20:13:44.827   522  1697 D OomAdjuster: Not killing cached processes
+12-10 20:13:45.061  3079  3625 W Adjust  : SANDBOX: Adjust is running in Sandbox mode. Use this setting for testing. Don't forget to set the environment to `production` before publishing!
+12-10 20:13:45.073  3079  3625 W Adjust  : SANDBOX: Adjust is running in Sandbox mode. Use this setting for testing. Don't forget to set the environment to `production` before publishing!
+12-10 20:13:45.083  3079  3625 W Adjust  : SANDBOX: Adjust is running in Sandbox mode. Use this setting for testing. Don't forget to set the environment to `production` before publishing!
+12-10 20:13:45.142  3079  3640 D Adjust  : Attribution file not found
+12-10 20:13:45.266  3079  3640 D Adjust  : Activity state file not found
+12-10 20:13:45.268  3079  3640 D Adjust  : Event metadata file not found
+12-10 20:13:45.268  3079  3640 D Adjust  : Global Callback parameters file not found
+12-10 20:13:45.269  3079  3640 D Adjust  : Global Partner parameters file not found
+12-10 20:13:45.269  3079  3640 D Adjust  : adjust_config.properties file not found in this app
+12-10 20:13:45.335  3079  3079 D PoC-Console: http://10.0.2.2:8001/ad.html:3 [ATTACKER-IFRAME] location.origin=http://10.0.2.2:8001 top-is-same-origin=false
+12-10 20:13:45.335  3079  3079 D PoC-Console: http://10.0.2.2:8001/ad.html:3 [ATTACKER-IFRAME] typeof AdjustBridge=object typeof fbmq_=object
+12-10 20:13:45.620  3079  3640 I Adjust  : Google Play Services Advertising ID read correctly at start time
+12-10 20:13:45.635  3079  3640 V Adjust  : Foreground timer configured to fire after 60.0 seconds of starting and cycles every 60.0 seconds
+12-10 20:13:45.638  3079  3640 D Adjust  : Lifecycle: Registering activity lifecycle callbacks
+12-10 20:13:45.640  3079  3688 D Adjust  : Package queue file not found
+12-10 20:13:45.640  3079  3640 V Adjust  : Foreground timer starting
+12-10 20:13:45.641  3079  3640 V Adjust  : Subsession start
+12-10 20:13:45.685  3079  3640 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:45.871  3079  3640 D Adjust  : InstallReferrer not integrated in project (com.android.installreferrer.api.InstallReferrerClient) thrown by (java.lang.ClassNotFoundException)
+12-10 20:13:45.871  3079  3688 D Adjust  : Added package 1 (session)
+12-10 20:13:45.874  3079  3688 V Adjust  : Path:      /session
+12-10 20:13:45.874  3079  3688 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:45.874  3079  3688 V Adjust  : Parameters:
+12-10 20:13:45.874  3079  3688 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:45.874  3079  3688 V Adjust  : 	api_level        34
+12-10 20:13:45.874  3079  3688 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:45.874  3079  3688 V Adjust  : 	app_version      1.0
+12-10 20:13:45.874  3079  3688 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:45.874  3079  3688 V Adjust  : 	country          US
+12-10 20:13:45.874  3079  3688 V Adjust  : 	cpu_type         x86_64
+12-10 20:13:45.874  3079  3688 V Adjust  : 	created_at       2026-12-10T20:13:45.672Z+0000
+12-10 20:13:45.874  3079  3688 V Adjust  : 	device_manufacturer Google
+12-10 20:13:45.874  3079  3688 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:45.874  3079  3688 V Adjust  : 	device_type      phone
+12-10 20:13:45.874  3079  3688 V Adjust  : 	display_height   640
+12-10 20:13:45.874  3079  3688 V Adjust  : 	display_width    320
+12-10 20:13:45.874  3079  3688 V Adjust  : 	enqueue_size     0
+12-10 20:13:45.874  3079  3688 V Adjust  : 	environment      sandbox
+12-10 20:13:45.874  3079  3688 V Adjust  : 	foreground       1
+12-10 20:13:45.874  3079  3688 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:45.874  3079  3688 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:45.874  3079  3688 V Adjust  : 	gps_adid_src     service
+12-10 20:13:45.874  3079  3688 V Adjust  : 	hardware_name    sdk_gphone64_x86_64-userdebug 14 UE1A.230829.050 12077443 dev-keys
+12-10 20:13:45.874  3079  3688 V Adjust  : 	initiating_package_name com.android.shell
+12-10 20:13:45.874  3079  3688 V Adjust  : 	installed_at     2026-12-10T20:13:39.606Z+0000
+12-10 20:13:45.874  3079  3688 V Adjust  : 	language         en
+12-10 20:13:45.874  3079  3688 V Adjust  : 	mcc              310
+12-10 20:13:45.874  3079  3688 V Adjust  : 	mnc              260
+12-10 20:13:45.874  3079  3688 V Adjust  : 	needs_response_details 1
+12-10 20:13:45.874  3079  3688 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:45.874  3079  3688 V Adjust  : 	os_build         UE1A.230829.050
+12-10 20:13:45.874  3079  3688 V Adjust  : 	os_name          android
+12-10 20:13:45.874  3079  3688 V Adjust  : 	os_version       14
+12-10 20:13:45.874  3079  3688 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:45.874  3079  3688 V Adjust  : 	screen_density   medium
+12-10 20:13:45.874  3079  3688 V Adjust  : 	screen_format    long
+12-10 20:13:45.874  3079  3688 V Adjust  : 	screen_size      normal
+12-10 20:13:45.874  3079  3688 V Adjust  : 	session_count    1
+12-10 20:13:45.874  3079  3688 V Adjust  : 	tracking_enabled 1
+12-10 20:13:45.874  3079  3688 V Adjust  : 	ui_mode          1
+12-10 20:13:45.874  3079  3688 V Adjust  : 	updated_at       2026-12-10T20:13:39.606Z+0000
+12-10 20:13:45.883  3079  3640 D Adjust  : Wrote Activity state: ec:0 sc:1 ssc:1 sl:0.0 ts:0.0 la:11:12:13 uuid:44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:45.888  3079  3688 D Adjust  : Wrote Package queue: [session]
+12-10 20:13:45.888  3079  3688 D Adjust  : Package handler wrote 1 packages
+12-10 20:13:45.892  3079  3701 D Adjust  : Signing all the parameters
+12-10 20:13:45.937  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:15): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532053 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:45.945  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:16): avc:  denied  { read } for  name="drivers" dev="proc" ino=4026531854 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_tty_drivers:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:45.949  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:17): avc:  denied  { read } for  name="version" dev="proc" ino=4026532032 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_version:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:45.953  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:18): avc:  denied  { read } for  name="u:object_r:serialno_prop:s0" dev="tmpfs" ino=277 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:serialno_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:45.953  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:19): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=320 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:45.957  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:20): avc:  denied  { read } for  name="u:object_r:serialno_prop:s0" dev="tmpfs" ino=277 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:serialno_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:45.957  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:21): avc:  denied  { read } for  name="product_name" dev="sysfs" ino=781 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:46.433  3079  3701 V Adjust  : authorizationHeader: Signature signature="KRror2WTB9dSws1LZggoKfNmrsjoExhCm5S3DYbCc0eVVovCDYGvUXyv97e9i5pcBtrSLm95OGcU5/DeX5IrQEz11ygCIrTKXdPx1V3wsYkkJPx3J7kzCewzKqjvpFoHcooPi0WhLfG69MeJ5GZvr8m1QiWHidJOoY+jQhYzlf+nXI56HmGGPcPLSVdphcLBMx7R5/Py/z2eqe47J3WDstf9r6AmuNlZTcM5dKzYIhNBZ5GyCYDdPjbcDEpT8m7d",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHNZTQpZARUDHRFFUgZzURU="
+12-10 20:13:46.433  3079  3701 D Adjust  : Making request to url : https://app.adjust-poc.invalid/session
+12-10 20:13:46.569  3079  3701 E Adjust  : Failed to track session. (Request failed: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname) Will retry later
+12-10 20:13:46.569  3079  3701 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:46.569  3079  3701 D Adjust  : Got response in PackageHandler
+12-10 20:13:46.571  3079  3701 D Adjust  : Wrote Package queue: [session]
+12-10 20:13:46.571  3079  3701 D Adjust  : Package handler wrote 1 packages
+12-10 20:13:46.590  3079  3701 D Adjust  : Finished tracking session
+12-10 20:13:46.591  3079  3701 V Adjust  : Waiting for 0.2 seconds before retrying session for the 1 time
+12-10 20:13:46.591  3079  3640 D Adjust  : Launching SessionResponse tasks
+12-10 20:13:46.591  3079  3768 V Adjust  : Attribution timer canceled
+12-10 20:13:46.591  3079  3768 V Adjust  : Attribution timer starting. Launching in 0.0 seconds
+12-10 20:13:46.592  3079  3769 V Adjust  : Attribution timer fired
+12-10 20:13:46.593  3079  3768 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:46.755  3079  3792 V Adjust  : Package handler can send
+12-10 20:13:46.756  3079  3701 D Adjust  : Signing all the parameters
+12-10 20:13:46.786  3079  3768 V Adjust  : Path:      attribution
+12-10 20:13:46.786  3079  3768 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:46.786  3079  3768 V Adjust  : Parameters:
+12-10 20:13:46.786  3079  3768 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:46.786  3079  3768 V Adjust  : 	api_level        34
+12-10 20:13:46.786  3079  3768 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:46.786  3079  3768 V Adjust  : 	app_version      1.0
+12-10 20:13:46.786  3079  3768 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:46.786  3079  3768 V Adjust  : 	created_at       2026-12-10T20:13:46.592Z+0000
+12-10 20:13:46.786  3079  3768 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:46.786  3079  3768 V Adjust  : 	device_type      phone
+12-10 20:13:46.786  3079  3768 V Adjust  : 	environment      sandbox
+12-10 20:13:46.786  3079  3768 V Adjust  : 	foreground       1
+12-10 20:13:46.786  3079  3768 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:46.786  3079  3768 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:46.786  3079  3768 V Adjust  : 	gps_adid_src     service
+12-10 20:13:46.786  3079  3768 V Adjust  : 	initiated_by     sdk
+12-10 20:13:46.786  3079  3768 V Adjust  : 	needs_response_details 1
+12-10 20:13:46.786  3079  3768 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:46.786  3079  3768 V Adjust  : 	os_name          android
+12-10 20:13:46.786  3079  3768 V Adjust  : 	os_version       14
+12-10 20:13:46.786  3079  3768 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:46.786  3079  3768 V Adjust  : 	tracking_enabled 1
+12-10 20:13:46.786  3079  3768 V Adjust  : 	ui_mode          1
+12-10 20:13:46.812  3079  3795 D Adjust  : Signing all the parameters
+12-10 20:13:47.038  3079  3701 V Adjust  : authorizationHeader: Signature signature="KRror2WTB9dSws1LZggoKRczkbTpf0AIPQI2ewSVud8O5Zs8ah4NTyhp4BI3/xWiLUtUh5v2QVqAm7DnDUk9Rx9ed7RJVlEUR21vHn0JtaEUeTxV37RhuiK4cIaqtcXCONTWqVQwIfU/dbXUHHHS02MlLhMIBzFbDrfn8YptpAAErwOoUtwEOoY10a/Bn46Rndor+vX0EgBL6xGGTLhwZuAIWZMvwMhKlu5+5L3GN8RNOooCfC4sZhDeMYsXXIb/",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHNZTQpZARUDHRFFUgZzURU="
+12-10 20:13:47.038  3079  3701 D Adjust  : Making request to url : https://app.adjust-poc.invalid/session
+12-10 20:13:47.044  3079  3701 E Adjust  : Failed to track session. (Request failed: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname) Will retry later
+12-10 20:13:47.044  3079  3701 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:47.044  3079  3701 D Adjust  : Got response in PackageHandler
+12-10 20:13:47.052  3079  3701 D Adjust  : Wrote Package queue: [session]
+12-10 20:13:47.052  3079  3701 D Adjust  : Package handler wrote 1 packages
+12-10 20:13:47.052  3079  3701 D Adjust  : Finished tracking session
+12-10 20:13:47.052  3079  3640 D Adjust  : Launching SessionResponse tasks
+12-10 20:13:47.045  3079  3079 W Adjust-pool-12-: type=1400 audit(0.0:31): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532053 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:47.045  3079  3079 W Adjust-pool-12-: type=1400 audit(0.0:32): avc:  denied  { read } for  name="drivers" dev="proc" ino=4026531854 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_tty_drivers:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:47.081  3079  3768 V Adjust  : Attribution timer canceled
+12-10 20:13:47.081  3079  3768 V Adjust  : Attribution timer starting. Launching in 0.0 seconds
+12-10 20:13:47.081  3079  3769 V Adjust  : Attribution timer fired
+12-10 20:13:47.082  3079  3768 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:47.082  3079  3701 V Adjust  : Waiting for 0.2 seconds before retrying session for the 2 time
+12-10 20:13:47.045  3079  3079 W Adjust-pool-12-: type=1400 audit(0.0:33): avc:  denied  { read } for  name="version" dev="proc" ino=4026532032 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_version:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:47.045  3079  3079 W Adjust-pool-12-: type=1400 audit(0.0:34): avc:  denied  { read } for  name="u:object_r:serialno_prop:s0" dev="tmpfs" ino=277 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:serialno_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:47.045  3079  3079 W Adjust-pool-12-: type=1400 audit(0.0:35): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=320 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:47.211  3079  3768 V Adjust  : Path:      attribution
+12-10 20:13:47.211  3079  3768 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:47.211  3079  3768 V Adjust  : Parameters:
+12-10 20:13:47.211  3079  3768 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:47.211  3079  3768 V Adjust  : 	api_level        34
+12-10 20:13:47.211  3079  3768 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:47.211  3079  3768 V Adjust  : 	app_version      1.0
+12-10 20:13:47.211  3079  3768 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:47.211  3079  3768 V Adjust  : 	created_at       2026-12-10T20:13:47.081Z+0000
+12-10 20:13:47.211  3079  3768 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:47.211  3079  3768 V Adjust  : 	device_type      phone
+12-10 20:13:47.211  3079  3768 V Adjust  : 	environment      sandbox
+12-10 20:13:47.211  3079  3768 V Adjust  : 	foreground       1
+12-10 20:13:47.211  3079  3768 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:47.211  3079  3768 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:47.211  3079  3768 V Adjust  : 	gps_adid_src     service
+12-10 20:13:47.211  3079  3768 V Adjust  : 	initiated_by     sdk
+12-10 20:13:47.211  3079  3768 V Adjust  : 	needs_response_details 1
+12-10 20:13:47.211  3079  3768 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:47.211  3079  3768 V Adjust  : 	os_name          android
+12-10 20:13:47.211  3079  3768 V Adjust  : 	os_version       14
+12-10 20:13:47.211  3079  3768 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:47.211  3079  3768 V Adjust  : 	tracking_enabled 1
+12-10 20:13:47.211  3079  3768 V Adjust  : 	ui_mode          1
+12-10 20:13:47.299  3079  3688 V Adjust  : Package handler can send
+12-10 20:13:47.300  3079  3701 D Adjust  : Signing all the parameters
+12-10 20:13:47.311  3079  3795 V Adjust  : authorizationHeader: Signature signature="VhyuhXhO7L1/cV8oGo1iJXCrksJIZdvQMzebRjwJl6J58MVyolSVYaTI47BFIDkFwv3Xv3JXigVYuhvsSe4BX+0w5FzuB/0jTWEx7B/p5tUcZv1vS7Y9cDEcPs4bGMU5deX1YmCus+MnFFqbdgZ0wulB3Zv6ZlxBILTY4JOMlItJsdQAClIKp146ylQA699I106SIIJkGVxclp70+Cl1HmYvlNgfZDUsX/Qh/ANg8Dz/r3OrK5kG+QnAzPUW8rGe",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHMI"
+12-10 20:13:47.312  3079  3795 D Adjust  : Making request to url: https://app.adjust-poc.invalid/attribution
+12-10 20:13:47.315  3079  3795 E Adjust  : Failed to track attribution. (Connecting and reading response: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname)
+12-10 20:13:47.315  3079  3795 E Adjust  : Empty response string buffer
+12-10 20:13:47.315  3079  3795 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:47.316  3079  3795 D Adjust  : Signing all the parameters
+12-10 20:13:47.562  3079  3795 W example.fbmqpoc: Long monitor contention with owner Adjust-pool-8-thread-1-ActivityPackageSender (3701) at void com.adjust.sdk.sig.Signer.sign(android.content.Context, java.util.Map, java.util.Map, java.util.Map)(r8-map-id-50f36c2f6dbb1f1f4069f6584f1798fc01925cf859372d68181d0fca7f3fe715:22) waiters=0 in void com.adjust.sdk.sig.Signer.sign(android.content.Context, java.util.Map, java.util.Map, java.util.Map) for 246ms
+12-10 20:13:47.567  3079  3701 V Adjust  : authorizationHeader: Signature signature="VhyuhXhO7L1/cV8oGo1iJem7cGS6kOYtdVgrBs4uLb4w8IcX00J8VzlXrgNgoxy7QlhH6pvRAmljM3y0+g4wUhy/ePtE/mp31aaLvgJTyjTU9U9vg9rQvDIX9+MVdGK8e+ZaYyu31a5ZJfHtfDajk0cX+eLDRu/iB+wv/HW+Bt+FT2IusL751hMKsYu3rxIl3KKNYfFc/r4vq3YuoJeAashub//WtR+gx5WKyqL1GnxQVmdaNzgzqDI0gdgq9v4B",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHNZTQpZARUDHRFFUgZzURU="
+12-10 20:13:47.567  3079  3701 D Adjust  : Making request to url : https://app.adjust-poc.invalid/session
+12-10 20:13:47.570  3079  3701 E Adjust  : Failed to track session. (Request failed: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname) Will retry later
+12-10 20:13:47.570  3079  3701 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:47.570  3079  3701 D Adjust  : Got response in PackageHandler
+12-10 20:13:47.572  3079  3701 D Adjust  : Wrote Package queue: [session]
+12-10 20:13:47.572  3079  3701 D Adjust  : Package handler wrote 1 packages
+12-10 20:13:47.572  3079  3701 D Adjust  : Finished tracking session
+12-10 20:13:47.572  3079  3640 D Adjust  : Launching SessionResponse tasks
+12-10 20:13:47.572  3079  3768 V Adjust  : Attribution timer canceled
+12-10 20:13:47.572  3079  3701 V Adjust  : Waiting for 0.8 seconds before retrying session for the 3 time
+12-10 20:13:47.572  3079  3768 V Adjust  : Attribution timer starting. Launching in 0.0 seconds
+12-10 20:13:47.573  3079  3769 V Adjust  : Attribution timer fired
+12-10 20:13:47.633  3079  3768 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:47.667  3079  3768 V Adjust  : Path:      attribution
+12-10 20:13:47.667  3079  3768 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:47.667  3079  3768 V Adjust  : Parameters:
+12-10 20:13:47.667  3079  3768 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:47.667  3079  3768 V Adjust  : 	api_level        34
+12-10 20:13:47.667  3079  3768 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:47.667  3079  3768 V Adjust  : 	app_version      1.0
+12-10 20:13:47.667  3079  3768 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:47.667  3079  3768 V Adjust  : 	created_at       2026-12-10T20:13:47.573Z+0000
+12-10 20:13:47.667  3079  3768 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:47.667  3079  3768 V Adjust  : 	device_type      phone
+12-10 20:13:47.667  3079  3768 V Adjust  : 	environment      sandbox
+12-10 20:13:47.667  3079  3768 V Adjust  : 	foreground       1
+12-10 20:13:47.667  3079  3768 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:47.667  3079  3768 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:47.667  3079  3768 V Adjust  : 	gps_adid_src     service
+12-10 20:13:47.667  3079  3768 V Adjust  : 	initiated_by     sdk
+12-10 20:13:47.667  3079  3768 V Adjust  : 	needs_response_details 1
+12-10 20:13:47.667  3079  3768 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:47.667  3079  3768 V Adjust  : 	os_name          android
+12-10 20:13:47.667  3079  3768 V Adjust  : 	os_version       14
+12-10 20:13:47.667  3079  3768 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:47.667  3079  3768 V Adjust  : 	tracking_enabled 1
+12-10 20:13:47.667  3079  3768 V Adjust  : 	ui_mode          1
+12-10 20:13:47.838  3079  3795 V Adjust  : authorizationHeader: Signature signature="VhyuhXhO7L1/cV8oGo1iJWHafExbmSEoYztpSf/UmcIe0NR3jJbfdhgvXo3OuOnrkpRhhJGcJ+qyGgLTlJppCA47x0PpPvFdNIvk4LvatCtfM3rPXFQ/2hAgMGvLa/efhqAqmrYLmEkO8OYe07jl6C+4gCI12iJTy84I7vTmraOws7szrmXH9/+Bz2NCZmUONRExSJx1eeAQLTK2E6psRhotyjgu5VyQdcHBEcxY9rjPX69n6umUyW92BNrh2HzJ",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHMI"
+12-10 20:13:47.838  3079  3795 D Adjust  : Making request to url: https://app.adjust-poc.invalid/attribution
+12-10 20:13:47.841  3079  3795 E Adjust  : Failed to track attribution. (Connecting and reading response: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname)
+12-10 20:13:47.841  3079  3795 E Adjust  : Empty response string buffer
+12-10 20:13:47.841  3079  3795 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:47.841  3079  3795 D Adjust  : Signing all the parameters
+12-10 20:13:48.065  3079  3795 V Adjust  : authorizationHeader: Signature signature="ewC1UWpUO+5pannxTQ8eyvv0To/0PDttqOXbUbarWtQcMV0jgp/1Nm2bhY6D89zqGn897TnsJxvjWiFszZlE9g1atP0qBe6zhz/k+Yeiyd442d/P5BFNEaYFM+qMW2gLWo9fylBvtxFGJ5RDxMtD+/aLecM7YqwGlszvotqRYvDYxn7aOZgt2n78GjQgXlJCHLaAOrbi19XX/oFqB4xOB7tX/Y46dMCkbI5qT+N0k+LPZrP8pgh6eMbEOQFFUp+9",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHMI"
+12-10 20:13:48.065  3079  3795 D Adjust  : Making request to url: https://app.adjust-poc.invalid/attribution
+12-10 20:13:48.068  3079  3795 E Adjust  : Failed to track attribution. (Connecting and reading response: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname)
+12-10 20:13:48.068  3079  3795 E Adjust  : Empty response string buffer
+12-10 20:13:48.068  3079  3795 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:48.366  3079  3792 V Adjust  : Package handler can send
+12-10 20:13:48.367  3079  3701 D Adjust  : Signing all the parameters
+12-10 20:13:48.401  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:63): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532053 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:48.401  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:64): avc:  denied  { read } for  name="drivers" dev="proc" ino=4026531854 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_tty_drivers:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:48.401  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:65): avc:  denied  { read } for  name="version" dev="proc" ino=4026532032 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_version:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:48.401  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:66): avc:  denied  { read } for  name="u:object_r:serialno_prop:s0" dev="tmpfs" ino=277 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:serialno_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:48.405  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:67): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=320 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:48.966  3079  3701 V Adjust  : authorizationHeader: Signature signature="ewC1UWpUO+5pannxTQ8eyvjZf8Amw+8JXXFUyzEq0SdAnqZGgkWRpWYo/xiZitHzM+d/oMxz9lWx5HJfpInCP+iR44vjUCFv8m+d5ou5Z4IFnQ7hmf6VffUHY8j/6goC7txWsn3DF+p07hgkdtaaf3krSANIF2IfZRsNXjiS+xW09pLwIaQvy0LoFNUVFvEarTkbBe1fYsoRxNO2lN/REOsRNf2rVhMfGl/UrCE0GKsQXWC5Plngw27TLOHv65u/",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHNZTQpZARUDHRFFUgZzURU="
+12-10 20:13:48.966  3079  3701 D Adjust  : Making request to url : https://app.adjust-poc.invalid/session
+12-10 20:13:49.005  3079  3701 E Adjust  : Failed to track session. (Request failed: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname) Will retry later
+12-10 20:13:49.005  3079  3701 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:49.005  3079  3701 D Adjust  : Got response in PackageHandler
+12-10 20:13:49.008  3079  3701 D Adjust  : Wrote Package queue: [session]
+12-10 20:13:49.008  3079  3701 D Adjust  : Package handler wrote 1 packages
+12-10 20:13:49.008  3079  3701 D Adjust  : Finished tracking session
+12-10 20:13:49.009  3079  3701 V Adjust  : Waiting for 0.9 seconds before retrying session for the 4 time
+12-10 20:13:49.013  3079  3640 D Adjust  : Launching SessionResponse tasks
+12-10 20:13:49.013  3079  3768 V Adjust  : Attribution timer canceled
+12-10 20:13:49.013  3079  3768 V Adjust  : Attribution timer starting. Launching in 0.0 seconds
+12-10 20:13:49.014  3079  3769 V Adjust  : Attribution timer fired
+12-10 20:13:49.039  3079  3768 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:49.153  3079  3768 V Adjust  : Path:      attribution
+12-10 20:13:49.153  3079  3768 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:49.153  3079  3768 V Adjust  : Parameters:
+12-10 20:13:49.153  3079  3768 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:49.153  3079  3768 V Adjust  : 	api_level        34
+12-10 20:13:49.153  3079  3768 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:49.153  3079  3768 V Adjust  : 	app_version      1.0
+12-10 20:13:49.153  3079  3768 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:49.153  3079  3768 V Adjust  : 	created_at       2026-12-10T20:13:49.014Z+0000
+12-10 20:13:49.153  3079  3768 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:49.153  3079  3768 V Adjust  : 	device_type      phone
+12-10 20:13:49.153  3079  3768 V Adjust  : 	environment      sandbox
+12-10 20:13:49.153  3079  3768 V Adjust  : 	foreground       1
+12-10 20:13:49.153  3079  3768 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:49.153  3079  3768 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:49.153  3079  3768 V Adjust  : 	gps_adid_src     service
+12-10 20:13:49.153  3079  3768 V Adjust  : 	initiated_by     sdk
+12-10 20:13:49.153  3079  3768 V Adjust  : 	needs_response_details 1
+12-10 20:13:49.153  3079  3768 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:49.153  3079  3768 V Adjust  : 	os_name          android
+12-10 20:13:49.153  3079  3768 V Adjust  : 	os_version       14
+12-10 20:13:49.153  3079  3768 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:49.153  3079  3768 V Adjust  : 	tracking_enabled 1
+12-10 20:13:49.153  3079  3768 V Adjust  : 	ui_mode          1
+12-10 20:13:49.158  3079  3795 D Adjust  : Signing all the parameters
+12-10 20:13:49.748  3079  3795 V Adjust  : authorizationHeader: Signature signature="HfwZUBQewYdEHv7SPZCeLIjlAyphlCrX2QeAxeDoQRLwg+Lq56W4pzHfogNpXaeeOiJMNJuDUWM+QFNfyDBouv4zSrxDh0YFUzi7RtA7LYNswDygZEV2lwxgA2VZFvCskfe+/h/R66BHXjoXqf7B4pXGncs4ScipYL4GpUkvwSoobFhoUjlHll4O/q8QPtU5/Z69FX9DP/GzOw+tHuTXx104LuzOM+SoEEz5slHtl7AFVZZfvFBaExTW4v/OadIb",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHMI"
+12-10 20:13:49.748  3079  3795 D Adjust  : Making request to url: https://app.adjust-poc.invalid/attribution
+12-10 20:13:49.781  3079  3795 E Adjust  : Failed to track attribution. (Connecting and reading response: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname)
+12-10 20:13:49.781  3079  3795 E Adjust  : Empty response string buffer
+12-10 20:13:49.781  3079  3795 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:49.831   522   594 D OomAdjuster: Not killing cached processes
+12-10 20:13:49.881  3079  3688 V Adjust  : Package handler can send
+12-10 20:13:49.885  3079  3701 D Adjust  : Signing all the parameters
+12-10 20:13:49.897  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:79): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532053 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:49.905  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:80): avc:  denied  { read } for  name="drivers" dev="proc" ino=4026531854 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_tty_drivers:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:49.905  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:81): avc:  denied  { read } for  name="version" dev="proc" ino=4026532032 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_version:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:49.905  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:82): avc:  denied  { read } for  name="u:object_r:serialno_prop:s0" dev="tmpfs" ino=277 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:serialno_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:49.905  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:83): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=320 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:50.211  3079  3701 V Adjust  : authorizationHeader: Signature signature="fcsNpjG6QF0gld0tROmHhSGPkJLm0z1P5XEpWk1uy84NJoq0PXxu8eYH5XgtGMvFAX5QYUe9jWSem3D0Naa3d6vhFZDe2H6GrhRPAKfzszBFRzA4zDnrpTK4ppDkEovx60RK+oUN5Uz47pN60I/MCiI/bm8iAD4VyYwYH7Lbv3h0H4Zaq7rV8q3DbymcM3jh1vyLa3Q1/yTY4zMFC5yXC6WvTRumoXbS2DmhDXn17YukI9b4X9TyzHXBF3lBO0S+",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHNZTQpZARUDHRFFUgZzURU="
+12-10 20:13:50.211  3079  3701 D Adjust  : Making request to url : https://app.adjust-poc.invalid/session
+12-10 20:13:50.245  3079  3701 E Adjust  : Failed to track session. (Request failed: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname) Will retry later
+12-10 20:13:50.245  3079  3701 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:50.245  3079  3701 D Adjust  : Got response in PackageHandler
+12-10 20:13:50.247  3079  3701 D Adjust  : Wrote Package queue: [session]
+12-10 20:13:50.248  3079  3701 D Adjust  : Package handler wrote 1 packages
+12-10 20:13:50.248  3079  3701 D Adjust  : Finished tracking session
+12-10 20:13:50.249  3079  3701 V Adjust  : Waiting for 2.5 seconds before retrying session for the 5 time
+12-10 20:13:50.249  3079  3640 D Adjust  : Launching SessionResponse tasks
+12-10 20:13:50.249  3079  3768 V Adjust  : Attribution timer canceled
+12-10 20:13:50.249  3079  3768 V Adjust  : Attribution timer starting. Launching in 0.0 seconds
+12-10 20:13:50.249  3079  3769 V Adjust  : Attribution timer fired
+12-10 20:13:50.303  3079  3768 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:50.318  3079  3079 D PoC-Console: http://10.0.2.2:8001/ad.html:3 [ATTACKER-IFRAME] control: AdjustBridge.trackEvent called (no token)
+12-10 20:13:50.318  3079  3079 D PoC-Console: http://10.0.2.2:8001/ad.html:3 [ATTACKER-IFRAME] control: AdjustBridge.trackEvent called (wrong token)
+12-10 20:13:50.323  3079  3625 D Adjust  : FB pixel event received, eventName: fb_mobile_purchase, payload: {fake_order_id=FAKE-1, _fb_pixel_referral_id=attacker-pixel, injected_by=cross-origin-iframe}
+12-10 20:13:50.324  3079  3079 D PoC-Console: http://10.0.2.2:8001/ad.html:3 [ATTACKER-IFRAME] bypass: fbmq_.sendEvent #1 sent
+12-10 20:13:50.325  3079  3625 D Adjust  : FB pixel event received, eventName: fb_mobile_purchase, payload: {fake_order_id=FAKE-2, _fb_pixel_referral_id=attacker-pixel, injected_by=cross-origin-iframe}
+12-10 20:13:50.325  3079  3079 D PoC-Console: http://10.0.2.2:8001/ad.html:3 [ATTACKER-IFRAME] bypass: fbmq_.sendEvent #2 sent
+12-10 20:13:50.326  3079  3625 D Adjust  : FB pixel event received, eventName: fb_mobile_purchase, payload: {fake_order_id=FAKE-3, _fb_pixel_referral_id=attacker-pixel, injected_by=cross-origin-iframe}
+12-10 20:13:50.327  3079  3079 D PoC-Console: http://10.0.2.2:8001/ad.html:3 [ATTACKER-IFRAME] bypass: fbmq_.sendEvent #3 sent
+12-10 20:13:50.327  3079  3625 D Adjust  : No mapping found for the fb pixel event any_unmapped_name, trying to fall back to the default event token
+12-10 20:13:50.327  3079  3625 D Adjust  : FB pixel event received, eventName: any_unmapped_name, payload: {note=falls back to default token, _fb_pixel_referral_id=attacker-pixel, injected_by=cross-origin-iframe}
+12-10 20:13:50.328  3079  3079 D PoC-Console: http://10.0.2.2:8001/ad.html:3 [ATTACKER-IFRAME] bypass: unmapped event sent (default token fallback)
+12-10 20:13:50.442  3079  3640 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:50.454  3079  3768 V Adjust  : Path:      attribution
+12-10 20:13:50.454  3079  3768 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:50.454  3079  3768 V Adjust  : Parameters:
+12-10 20:13:50.454  3079  3768 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:50.454  3079  3768 V Adjust  : 	api_level        34
+12-10 20:13:50.454  3079  3768 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:50.454  3079  3768 V Adjust  : 	app_version      1.0
+12-10 20:13:50.454  3079  3768 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:50.454  3079  3768 V Adjust  : 	created_at       2026-12-10T20:13:50.250Z+0000
+12-10 20:13:50.454  3079  3768 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:50.454  3079  3768 V Adjust  : 	device_type      phone
+12-10 20:13:50.454  3079  3768 V Adjust  : 	environment      sandbox
+12-10 20:13:50.454  3079  3768 V Adjust  : 	foreground       1
+12-10 20:13:50.454  3079  3768 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:50.454  3079  3768 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:50.454  3079  3768 V Adjust  : 	gps_adid_src     service
+12-10 20:13:50.454  3079  3768 V Adjust  : 	initiated_by     sdk
+12-10 20:13:50.454  3079  3768 V Adjust  : 	needs_response_details 1
+12-10 20:13:50.454  3079  3768 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:50.454  3079  3768 V Adjust  : 	os_name          android
+12-10 20:13:50.454  3079  3768 V Adjust  : 	os_version       14
+12-10 20:13:50.454  3079  3768 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:50.454  3079  3768 V Adjust  : 	tracking_enabled 1
+12-10 20:13:50.454  3079  3768 V Adjust  : 	ui_mode          1
+12-10 20:13:50.459  3079  3795 D Adjust  : Signing all the parameters
+12-10 20:13:50.475  3079  3792 D Adjust  : Added package 2 (event'a4fd35')
+12-10 20:13:50.479  3079  3792 V Adjust  : Path:      /event
+12-10 20:13:50.479  3079  3792 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:50.479  3079  3792 V Adjust  : Parameters:
+12-10 20:13:50.479  3079  3792 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:50.479  3079  3792 V Adjust  : 	api_level        34
+12-10 20:13:50.479  3079  3792 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:50.479  3079  3792 V Adjust  : 	app_version      1.0
+12-10 20:13:50.479  3079  3792 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:50.479  3079  3792 V Adjust  : 	country          US
+12-10 20:13:50.479  3079  3792 V Adjust  : 	cpu_type         x86_64
+12-10 20:13:50.479  3079  3792 V Adjust  : 	created_at       2026-12-10T20:13:50.323Z+0000
+12-10 20:13:50.479  3079  3792 V Adjust  : 	device_manufacturer Google
+12-10 20:13:50.479  3079  3792 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:50.479  3079  3792 V Adjust  : 	device_type      phone
+12-10 20:13:50.479  3079  3792 V Adjust  : 	display_height   640
+12-10 20:13:50.479  3079  3792 V Adjust  : 	display_width    320
+12-10 20:13:50.479  3079  3792 V Adjust  : 	enqueue_size     1
+12-10 20:13:50.479  3079  3792 V Adjust  : 	environment      sandbox
+12-10 20:13:50.479  3079  3792 V Adjust  : 	event_count      1
+12-10 20:13:50.479  3079  3792 V Adjust  : 	event_token      a4fd35
+12-10 20:13:50.479  3079  3792 V Adjust  : 	foreground       1
+12-10 20:13:50.479  3079  3792 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:50.479  3079  3792 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:50.479  3079  3792 V Adjust  : 	gps_adid_src     service
+12-10 20:13:50.479  3079  3792 V Adjust  : 	hardware_name    sdk_gphone64_x86_64-userdebug 14 UE1A.230829.050 12077443 dev-keys
+12-10 20:13:50.479  3079  3792 V Adjust  : 	language         en
+12-10 20:13:50.479  3079  3792 V Adjust  : 	mcc              310
+12-10 20:13:50.479  3079  3792 V Adjust  : 	mnc              260
+12-10 20:13:50.479  3079  3792 V Adjust  : 	needs_response_details 1
+12-10 20:13:50.479  3079  3792 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:50.479  3079  3792 V Adjust  : 	os_build         UE1A.230829.050
+12-10 20:13:50.479  3079  3792 V Adjust  : 	os_name          android
+12-10 20:13:50.479  3079  3792 V Adjust  : 	os_version       14
+12-10 20:13:50.479  3079  3792 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:50.479  3079  3792 V Adjust  : 	partner_params   {"fake_order_id":"FAKE-1","_fb_pixel_referral_id":"attacker-pixel","injected_by":"cross-origin-iframe"}
+12-10 20:13:50.479  3079  3792 V Adjust  : 	screen_density   medium
+12-10 20:13:50.479  3079  3792 V Adjust  : 	screen_format    long
+12-10 20:13:50.479  3079  3792 V Adjust  : 	screen_size      normal
+12-10 20:13:50.479  3079  3792 V Adjust  : 	seq              1
+12-10 20:13:50.479  3079  3792 V Adjust  : 	session_count    1
+12-10 20:13:50.479  3079  3792 V Adjust  : 	session_length   5
+12-10 20:13:50.479  3079  3792 V Adjust  : 	subsession_count 1
+12-10 20:13:50.479  3079  3792 V Adjust  : 	time_spent       5
+12-10 20:13:50.479  3079  3792 V Adjust  : 	tracking_enabled 1
+12-10 20:13:50.479  3079  3792 V Adjust  : 	ui_mode          1
+12-10 20:13:50.481  3079  3640 D Adjust  : Wrote Activity state: ec:1 sc:1 ssc:1 sl:4.7 ts:4.7 la:11:12:13 uuid:44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:50.484  3079  3640 D Adjust  : Wrote Event metadata: com.adjust.sdk.EventMetadata@a892b887
+12-10 20:13:50.488  3079  3640 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:50.489  3079  3792 D Adjust  : Wrote Package queue: [session, event'a4fd35']
+12-10 20:13:50.490  3079  3792 D Adjust  : Package handler wrote 2 packages
+12-10 20:13:50.490  3079  3792 V Adjust  : Package handler is already sending
+12-10 20:13:50.548  3079  3640 D Adjust  : Wrote Activity state: ec:2 sc:1 ssc:1 sl:4.8 ts:4.8 la:11:12:13 uuid:44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:50.553  3079  3792 D Adjust  : Added package 3 (event'a4fd35')
+12-10 20:13:50.556  3079  3640 D Adjust  : Wrote Event metadata: com.adjust.sdk.EventMetadata@a892b886
+12-10 20:13:50.557  3079  3792 V Adjust  : Path:      /event
+12-10 20:13:50.557  3079  3792 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:50.557  3079  3792 V Adjust  : Parameters:
+12-10 20:13:50.557  3079  3792 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:50.557  3079  3792 V Adjust  : 	api_level        34
+12-10 20:13:50.557  3079  3792 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:50.557  3079  3792 V Adjust  : 	app_version      1.0
+12-10 20:13:50.557  3079  3792 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:50.557  3079  3792 V Adjust  : 	country          US
+12-10 20:13:50.557  3079  3792 V Adjust  : 	cpu_type         x86_64
+12-10 20:13:50.557  3079  3792 V Adjust  : 	created_at       2026-12-10T20:13:50.487Z+0000
+12-10 20:13:50.557  3079  3792 V Adjust  : 	device_manufacturer Google
+12-10 20:13:50.557  3079  3792 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:50.557  3079  3792 V Adjust  : 	device_type      phone
+12-10 20:13:50.557  3079  3792 V Adjust  : 	display_height   640
+12-10 20:13:50.557  3079  3792 V Adjust  : 	display_width    320
+12-10 20:13:50.557  3079  3792 V Adjust  : 	enqueue_size     2
+12-10 20:13:50.557  3079  3792 V Adjust  : 	environment      sandbox
+12-10 20:13:50.557  3079  3792 V Adjust  : 	event_count      2
+12-10 20:13:50.557  3079  3792 V Adjust  : 	event_token      a4fd35
+12-10 20:13:50.557  3079  3792 V Adjust  : 	foreground       1
+12-10 20:13:50.557  3079  3792 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:50.557  3079  3792 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:50.557  3079  3792 V Adjust  : 	gps_adid_src     service
+12-10 20:13:50.557  3079  3792 V Adjust  : 	hardware_name    sdk_gphone64_x86_64-userdebug 14 UE1A.230829.050 12077443 dev-keys
+12-10 20:13:50.557  3079  3792 V Adjust  : 	language         en
+12-10 20:13:50.557  3079  3792 V Adjust  : 	mcc              310
+12-10 20:13:50.557  3079  3792 V Adjust  : 	mnc              260
+12-10 20:13:50.557  3079  3792 V Adjust  : 	needs_response_details 1
+12-10 20:13:50.557  3079  3792 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:50.557  3079  3792 V Adjust  : 	os_build         UE1A.230829.050
+12-10 20:13:50.557  3079  3792 V Adjust  : 	os_name          android
+12-10 20:13:50.557  3079  3792 V Adjust  : 	os_version       14
+12-10 20:13:50.557  3079  3792 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:50.557  3079  3792 V Adjust  : 	partner_params   {"fake_order_id":"FAKE-2","_fb_pixel_referral_id":"attacker-pixel","injected_by":"cross-origin-iframe"}
+12-10 20:13:50.557  3079  3792 V Adjust  : 	screen_density   medium
+12-10 20:13:50.557  3079  3792 V Adjust  : 	screen_format    long
+12-10 20:13:50.557  3079  3792 V Adjust  : 	screen_size      normal
+12-10 20:13:50.557  3079  3792 V Adjust  : 	seq              2
+12-10 20:13:50.557  3079  3792 V Adjust  : 	session_count    1
+12-10 20:13:50.557  3079  3792 V Adjust  : 	session_length   5
+12-10 20:13:50.557  3079  3792 V Adjust  : 	subsession_count 1
+12-10 20:13:50.557  3079  3792 V Adjust  : 	time_spent       5
+12-10 20:13:50.557  3079  3792 V Adjust  : 	tracking_enabled 1
+12-10 20:13:50.557  3079  3792 V Adjust  : 	ui_mode          1
+12-10 20:13:50.560  3079  3792 D Adjust  : Wrote Package queue: [session, event'a4fd35', event'a4fd35']
+12-10 20:13:50.561  3079  3792 D Adjust  : Package handler wrote 3 packages
+12-10 20:13:50.561  3079  3792 V Adjust  : Package handler is already sending
+12-10 20:13:50.650  3079  3640 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:50.670  3079  3792 D Adjust  : Added package 4 (event'a4fd35')
+12-10 20:13:50.678  3079  3792 V Adjust  : Path:      /event
+12-10 20:13:50.678  3079  3792 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:50.678  3079  3792 V Adjust  : Parameters:
+12-10 20:13:50.678  3079  3792 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:50.678  3079  3792 V Adjust  : 	api_level        34
+12-10 20:13:50.678  3079  3792 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:50.678  3079  3792 V Adjust  : 	app_version      1.0
+12-10 20:13:50.678  3079  3792 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:50.678  3079  3792 V Adjust  : 	country          US
+12-10 20:13:50.678  3079  3792 V Adjust  : 	cpu_type         x86_64
+12-10 20:13:50.678  3079  3792 V Adjust  : 	created_at       2026-12-10T20:13:50.557Z+0000
+12-10 20:13:50.678  3079  3792 V Adjust  : 	device_manufacturer Google
+12-10 20:13:50.678  3079  3792 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:50.678  3079  3792 V Adjust  : 	device_type      phone
+12-10 20:13:50.678  3079  3792 V Adjust  : 	display_height   640
+12-10 20:13:50.678  3079  3792 V Adjust  : 	display_width    320
+12-10 20:13:50.678  3079  3792 V Adjust  : 	enqueue_size     3
+12-10 20:13:50.678  3079  3792 V Adjust  : 	environment      sandbox
+12-10 20:13:50.678  3079  3792 V Adjust  : 	event_count      3
+12-10 20:13:50.678  3079  3792 V Adjust  : 	event_token      a4fd35
+12-10 20:13:50.678  3079  3792 V Adjust  : 	foreground       1
+12-10 20:13:50.678  3079  3792 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:50.678  3079  3792 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:50.678  3079  3792 V Adjust  : 	gps_adid_src     service
+12-10 20:13:50.678  3079  3792 V Adjust  : 	hardware_name    sdk_gphone64_x86_64-userdebug 14 UE1A.230829.050 12077443 dev-keys
+12-10 20:13:50.678  3079  3792 V Adjust  : 	language         en
+12-10 20:13:50.678  3079  3792 V Adjust  : 	mcc              310
+12-10 20:13:50.678  3079  3792 V Adjust  : 	mnc              260
+12-10 20:13:50.678  3079  3792 V Adjust  : 	needs_response_details 1
+12-10 20:13:50.678  3079  3792 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:50.678  3079  3792 V Adjust  : 	os_build         UE1A.230829.050
+12-10 20:13:50.678  3079  3792 V Adjust  : 	os_name          android
+12-10 20:13:50.678  3079  3792 V Adjust  : 	os_version       14
+12-10 20:13:50.678  3079  3792 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:50.678  3079  3792 V Adjust  : 	partner_params   {"fake_order_id":"FAKE-3","_fb_pixel_referral_id":"attacker-pixel","injected_by":"cross-origin-iframe"}
+12-10 20:13:50.678  3079  3792 V Adjust  : 	screen_density   medium
+12-10 20:13:50.678  3079  3792 V Adjust  : 	screen_format    long
+12-10 20:13:50.678  3079  3792 V Adjust  : 	screen_size      normal
+12-10 20:13:50.678  3079  3792 V Adjust  : 	seq              3
+12-10 20:13:50.678  3079  3792 V Adjust  : 	session_count    1
+12-10 20:13:50.678  3079  3792 V Adjust  : 	session_length   5
+12-10 20:13:50.678  3079  3792 V Adjust  : 	subsession_count 1
+12-10 20:13:50.678  3079  3792 V Adjust  : 	time_spent       5
+12-10 20:13:50.678  3079  3792 V Adjust  : 	tracking_enabled 1
+12-10 20:13:50.678  3079  3792 V Adjust  : 	ui_mode          1
+12-10 20:13:50.769  3079  3792 D Adjust  : Wrote Package queue: [session, event'a4fd35', event'a4fd35', event'a4fd35']
+12-10 20:13:50.777  3079  3792 D Adjust  : Package handler wrote 4 packages
+12-10 20:13:50.778  3079  3792 V Adjust  : Package handler is already sending
+12-10 20:13:50.780  3079  3640 D Adjust  : Wrote Activity state: ec:3 sc:1 ssc:1 sl:4.9 ts:4.9 la:11:12:13 uuid:44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:50.783  3079  3640 D Adjust  : Wrote Event metadata: com.adjust.sdk.EventMetadata@a892b885
+12-10 20:13:50.787  3079  3795 V Adjust  : authorizationHeader: Signature signature="fcsNpjG6QF0gld0tROmHhecNaqc44KVTcWap+ispQlDLVrLqDxSbTTKFTV/LebYP9hhVj6p2YW68ImZmcTyPBThjaS3EW9aAWaM9iw8a2KgTce9JyeYTBIIhruuvG5MKyiYOT6kT79iwgwu5U9NKssAwKezT/gr+baOspHFLFiGhwyApUeCIieBQid5T0Q0kmo8aBzNAKmkLHW038FF6v5DYvetoNFN2CyN1bf9K+aeI9Abqno58uT5QdlEWbhtP",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHMI"
+12-10 20:13:50.787  3079  3795 D Adjust  : Making request to url: https://app.adjust-poc.invalid/attribution
+12-10 20:13:50.791  3079  3640 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:50.796  3079  3795 E Adjust  : Failed to track attribution. (Connecting and reading response: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname)
+12-10 20:13:50.796  3079  3795 E Adjust  : Empty response string buffer
+12-10 20:13:50.796  3079  3795 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:50.835  3079  3792 D Adjust  : Added package 5 (event'34vgg9')
+12-10 20:13:50.837  3079  3640 D Adjust  : Wrote Activity state: ec:4 sc:1 ssc:1 sl:5.1 ts:5.1 la:11:12:13 uuid:44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:50.838  3079  3792 V Adjust  : Path:      /event
+12-10 20:13:50.838  3079  3792 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:50.838  3079  3792 V Adjust  : Parameters:
+12-10 20:13:50.838  3079  3792 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:50.838  3079  3792 V Adjust  : 	api_level        34
+12-10 20:13:50.838  3079  3792 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:50.838  3079  3792 V Adjust  : 	app_version      1.0
+12-10 20:13:50.838  3079  3792 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:50.838  3079  3792 V Adjust  : 	country          US
+12-10 20:13:50.838  3079  3792 V Adjust  : 	cpu_type         x86_64
+12-10 20:13:50.838  3079  3792 V Adjust  : 	created_at       2026-12-10T20:13:50.784Z+0000
+12-10 20:13:50.838  3079  3792 V Adjust  : 	device_manufacturer Google
+12-10 20:13:50.838  3079  3792 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:50.838  3079  3792 V Adjust  : 	device_type      phone
+12-10 20:13:50.838  3079  3792 V Adjust  : 	display_height   640
+12-10 20:13:50.838  3079  3792 V Adjust  : 	display_width    320
+12-10 20:13:50.838  3079  3792 V Adjust  : 	enqueue_size     4
+12-10 20:13:50.838  3079  3792 V Adjust  : 	environment      sandbox
+12-10 20:13:50.838  3079  3792 V Adjust  : 	event_count      4
+12-10 20:13:50.838  3079  3792 V Adjust  : 	event_token      34vgg9
+12-10 20:13:50.838  3079  3792 V Adjust  : 	foreground       1
+12-10 20:13:50.838  3079  3792 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:50.838  3079  3792 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:50.838  3079  3792 V Adjust  : 	gps_adid_src     service
+12-10 20:13:50.838  3079  3792 V Adjust  : 	hardware_name    sdk_gphone64_x86_64-userdebug 14 UE1A.230829.050 12077443 dev-keys
+12-10 20:13:50.838  3079  3792 V Adjust  : 	language         en
+12-10 20:13:50.838  3079  3792 V Adjust  : 	mcc              310
+12-10 20:13:50.838  3079  3792 V Adjust  : 	mnc              260
+12-10 20:13:50.838  3079  3792 V Adjust  : 	needs_response_details 1
+12-10 20:13:50.838  3079  3792 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:50.838  3079  3792 V Adjust  : 	os_build         UE1A.230829.050
+12-10 20:13:50.838  3079  3792 V Adjust  : 	os_name          android
+12-10 20:13:50.838  3079  3792 V Adjust  : 	os_version       14
+12-10 20:13:50.838  3079  3792 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:50.838  3079  3792 V Adjust  : 	partner_params   {"note":"falls back to default token","_fb_pixel_referral_id":"attacker-pixel","injected_by":"cross-origin-iframe"}
+12-10 20:13:50.838  3079  3792 V Adjust  : 	screen_density   medium
+12-10 20:13:50.838  3079  3792 V Adjust  : 	screen_format    long
+12-10 20:13:50.838  3079  3792 V Adjust  : 	screen_size      normal
+12-10 20:13:50.838  3079  3792 V Adjust  : 	seq              1
+12-10 20:13:50.838  3079  3792 V Adjust  : 	session_count    1
+12-10 20:13:50.838  3079  3792 V Adjust  : 	session_length   5
+12-10 20:13:50.838  3079  3792 V Adjust  : 	subsession_count 1
+12-10 20:13:50.838  3079  3792 V Adjust  : 	time_spent       5
+12-10 20:13:50.838  3079  3792 V Adjust  : 	tracking_enabled 1
+12-10 20:13:50.838  3079  3792 V Adjust  : 	ui_mode          1
+12-10 20:13:50.843  3079  3640 D Adjust  : Wrote Event metadata: com.adjust.sdk.EventMetadata@2add98a
+12-10 20:13:50.847  3079  3792 D Adjust  : Wrote Package queue: [session, event'a4fd35', event'a4fd35', event'a4fd35', event'34vgg9']
+12-10 20:13:50.847  3079  3792 D Adjust  : Package handler wrote 5 packages
+12-10 20:13:50.847  3079  3792 V Adjust  : Package handler is already sending
+12-10 20:13:52.782  3079  3792 V Adjust  : Package handler can send
+12-10 20:13:52.784  3079  3701 D Adjust  : Signing all the parameters
+12-10 20:13:52.833  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:97): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532053 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:52.841  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:98): avc:  denied  { read } for  name="drivers" dev="proc" ino=4026531854 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_tty_drivers:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:52.841  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:99): avc:  denied  { read } for  name="version" dev="proc" ino=4026532032 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_version:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:52.841  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:100): avc:  denied  { read } for  name="u:object_r:serialno_prop:s0" dev="tmpfs" ino=277 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:serialno_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:52.841  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:101): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=320 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:52.841  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:102): avc:  denied  { read } for  name="u:object_r:serialno_prop:s0" dev="tmpfs" ino=277 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:serialno_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:52.841  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:103): avc:  denied  { read } for  name="product_name" dev="sysfs" ino=781 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:52.841  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:104): avc:  denied  { read } for  name="sys_vendor" dev="sysfs" ino=780 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:53.170  3079  3701 V Adjust  : authorizationHeader: Signature signature="aGcQ5FVF5XZ2ylnnY26lGCVAorz1uplM6H9QZCNGCDM/Z2pGUsHtOHZ831OkXg+UPajh/tH4UWAPUlCHS7TqwsoJY/IquoDaUaSwUnJBmK4dfAZFuEN0gPKCEVy0t+NfvZei8pmvcMEahdavvOhrgOS3pdwqJx5idCcq44fTEGgFcy03vFTpX8S7YJnDwDnwL1o/NyyDIM8lIUQAfJ4iX9wLjfo9cWoBZIoE0sTWdYpj5zkLp7BYAlLY4grtq6qE",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHNZTQpZARUDHRFFUgZzURU="
+12-10 20:13:53.171  3079  3701 D Adjust  : Making request to url : https://app.adjust-poc.invalid/session
+12-10 20:13:53.266  3079  3701 E Adjust  : Failed to track session. (Request failed: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname) Will retry later
+12-10 20:13:53.266  3079  3701 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:53.266  3079  3701 D Adjust  : Got response in PackageHandler
+12-10 20:13:53.271  3079  3701 D Adjust  : Wrote Package queue: [session, event'a4fd35', event'a4fd35', event'a4fd35', event'34vgg9']
+12-10 20:13:53.271  3079  3701 D Adjust  : Package handler wrote 5 packages
+12-10 20:13:53.271  3079  3701 D Adjust  : Finished tracking session
+12-10 20:13:53.276  3079  3701 V Adjust  : Waiting for 4.2 seconds before retrying session for the 6 time
+12-10 20:13:53.276  3079  4400 D Adjust  : Launching SessionResponse tasks
+12-10 20:13:53.276  3079  3768 V Adjust  : Attribution timer canceled
+12-10 20:13:53.277  3079  3768 V Adjust  : Attribution timer starting. Launching in 0.0 seconds
+12-10 20:13:53.277  3079  3769 V Adjust  : Attribution timer fired
+12-10 20:13:53.281  3079  3768 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:53.293  3079  3768 V Adjust  : Path:      attribution
+12-10 20:13:53.293  3079  3768 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:53.293  3079  3768 V Adjust  : Parameters:
+12-10 20:13:53.293  3079  3768 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:53.293  3079  3768 V Adjust  : 	api_level        34
+12-10 20:13:53.293  3079  3768 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:53.293  3079  3768 V Adjust  : 	app_version      1.0
+12-10 20:13:53.293  3079  3768 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:53.293  3079  3768 V Adjust  : 	created_at       2026-12-10T20:13:53.280Z+0000
+12-10 20:13:53.293  3079  3768 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:53.293  3079  3768 V Adjust  : 	device_type      phone
+12-10 20:13:53.293  3079  3768 V Adjust  : 	environment      sandbox
+12-10 20:13:53.293  3079  3768 V Adjust  : 	foreground       1
+12-10 20:13:53.293  3079  3768 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:53.293  3079  3768 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:53.293  3079  3768 V Adjust  : 	gps_adid_src     service
+12-10 20:13:53.293  3079  3768 V Adjust  : 	initiated_by     sdk
+12-10 20:13:53.293  3079  3768 V Adjust  : 	needs_response_details 1
+12-10 20:13:53.293  3079  3768 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:53.293  3079  3768 V Adjust  : 	os_name          android
+12-10 20:13:53.293  3079  3768 V Adjust  : 	os_version       14
+12-10 20:13:53.293  3079  3768 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:53.293  3079  3768 V Adjust  : 	tracking_enabled 1
+12-10 20:13:53.293  3079  3768 V Adjust  : 	ui_mode          1
+12-10 20:13:53.294  3079  3795 D Adjust  : Signing all the parameters
+12-10 20:13:53.514  3079  3795 V Adjust  : authorizationHeader: Signature signature="aGcQ5FVF5XZ2ylnnY26lGAHn7pV/CmpmR3sgPAWnad7toMH3o8uRxbdYWzQw9toFGLMyLB9Fh7lS3LsPTTB3dSCNeDSk76ZcKATIGob3wISoW7Uh2LMq4ovzoKHB1rzJDW6/C6QGwVuzCLDymZjaWYnViCHVzXg2KUBVgu8BTdwQG7Vq2pQKb3b4yUYfow8yzRIGa3BusxHV1H3g1bvrZ4gk5yx8kliti6M61SBE8MKYpDHa+Jm2GwTQ0+x3wFJ8",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHMI"
+12-10 20:13:53.514  3079  3795 D Adjust  : Making request to url: https://app.adjust-poc.invalid/attribution
+12-10 20:13:53.517  3079  3795 E Adjust  : Failed to track attribution. (Connecting and reading response: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname)
+12-10 20:13:53.517  3079  3795 E Adjust  : Empty response string buffer
+12-10 20:13:53.517  3079  3795 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:54.834   522   536 D OomAdjuster: Not killing cached processes
+12-10 20:13:57.430  3079  3688 V Adjust  : Package handler can send
+12-10 20:13:57.431  3079  3701 D Adjust  : Signing all the parameters
+12-10 20:13:57.441  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:121): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532053 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:57.441  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:122): avc:  denied  { read } for  name="drivers" dev="proc" ino=4026531854 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_tty_drivers:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:57.445  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:123): avc:  denied  { read } for  name="version" dev="proc" ino=4026532032 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_version:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:57.445  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:124): avc:  denied  { read } for  name="u:object_r:serialno_prop:s0" dev="tmpfs" ino=277 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:serialno_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:57.449  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:125): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=320 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:57.449  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:126): avc:  denied  { read } for  name="u:object_r:serialno_prop:s0" dev="tmpfs" ino=277 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:serialno_prop:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:57.449  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:127): avc:  denied  { read } for  name="product_name" dev="sysfs" ino=781 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:13:57.782  3079  3701 V Adjust  : authorizationHeader: Signature signature="NBjzjEIMR0oiYVZiAU8kBeXVgLOfh3qAlRao2Tkd0sdkuw9ulzjpMxGJskXE5EQpe/hHc3rqtLX5csZdrOeVJ6ADmMsI8+tTkGKvU7x+swZrg9WC1jva/ZPL/TSdN/1pHc6CTPHju+jJPE27cXYd2X+ps6T5jTg5GQD1upm+dw2tSMDsd0adeow5TzhmFf8Ll+8vRK7JNx6POJbtQooc5sAmG4Q+EeSkPGiIL+D2UBgKB8myxw7f9c5DsY1Ogorv",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHNZTQpZARUDHRFFUgZzURU="
+12-10 20:13:57.782  3079  3701 D Adjust  : Making request to url : https://app.adjust-poc.invalid/session
+12-10 20:13:57.800  3079  3701 E Adjust  : Failed to track session. (Request failed: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname) Will retry later
+12-10 20:13:57.800  3079  3701 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:57.800  3079  3701 D Adjust  : Got response in PackageHandler
+12-10 20:13:57.804  3079  3701 D Adjust  : Wrote Package queue: [session, event'a4fd35', event'a4fd35', event'a4fd35', event'34vgg9']
+12-10 20:13:57.805  3079  3701 D Adjust  : Package handler wrote 5 packages
+12-10 20:13:57.805  3079  3701 D Adjust  : Finished tracking session
+12-10 20:13:57.805  3079  4400 D Adjust  : Launching SessionResponse tasks
+12-10 20:13:57.806  3079  3768 V Adjust  : Attribution timer canceled
+12-10 20:13:57.806  3079  3768 V Adjust  : Attribution timer starting. Launching in 0.0 seconds
+12-10 20:13:57.806  3079  3769 V Adjust  : Attribution timer fired
+12-10 20:13:57.807  3079  3768 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:13:57.808  3079  3701 V Adjust  : Waiting for 12.5 seconds before retrying session for the 7 time
+12-10 20:13:57.815  3079  3768 V Adjust  : Path:      attribution
+12-10 20:13:57.815  3079  3768 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:13:57.815  3079  3768 V Adjust  : Parameters:
+12-10 20:13:57.815  3079  3768 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:13:57.815  3079  3768 V Adjust  : 	api_level        34
+12-10 20:13:57.815  3079  3768 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:13:57.815  3079  3768 V Adjust  : 	app_version      1.0
+12-10 20:13:57.815  3079  3768 V Adjust  : 	attribution_deeplink 1
+12-10 20:13:57.815  3079  3768 V Adjust  : 	created_at       2026-12-10T20:13:57.807Z+0000
+12-10 20:13:57.815  3079  3768 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:13:57.815  3079  3768 V Adjust  : 	device_type      phone
+12-10 20:13:57.815  3079  3768 V Adjust  : 	environment      sandbox
+12-10 20:13:57.815  3079  3768 V Adjust  : 	foreground       1
+12-10 20:13:57.815  3079  3768 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:13:57.815  3079  3768 V Adjust  : 	gps_adid_attempt 1
+12-10 20:13:57.815  3079  3768 V Adjust  : 	gps_adid_src     service
+12-10 20:13:57.815  3079  3768 V Adjust  : 	initiated_by     sdk
+12-10 20:13:57.815  3079  3768 V Adjust  : 	needs_response_details 1
+12-10 20:13:57.815  3079  3768 V Adjust  : 	offline_mode_enabled 0
+12-10 20:13:57.815  3079  3768 V Adjust  : 	os_name          android
+12-10 20:13:57.815  3079  3768 V Adjust  : 	os_version       14
+12-10 20:13:57.815  3079  3768 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:13:57.815  3079  3768 V Adjust  : 	tracking_enabled 1
+12-10 20:13:57.815  3079  3768 V Adjust  : 	ui_mode          1
+12-10 20:13:57.816  3079  3795 D Adjust  : Signing all the parameters
+12-10 20:13:58.092  3079  3795 V Adjust  : authorizationHeader: Signature signature="NBjzjEIMR0oiYVZiAU8kBShm6mV1Bkue1RPYjD3HV5jHpCMhN+6qzQ8uxZFmmBnCL1XREtjCd+a++Nabcol4wEsoJjPECGRt6K3EfIycGe8h5Co3I5QNDXP4GciXFZLpa1yAZs/OfHjYdUdepi3gIbfDjd/q5FwCZ6rurwn+4aTtGxQOF0JcDTKmlNVbjo3wG7QOUUJ7XI8t4oZRi17U/JAfRAZZISG6xBbMeURQg4Jf0Tt78dfV65DebuCaKrtQ",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHMI"
+12-10 20:13:58.092  3079  3795 D Adjust  : Making request to url: https://app.adjust-poc.invalid/attribution
+12-10 20:13:58.095  3079  3795 E Adjust  : Failed to track attribution. (Connecting and reading response: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname)
+12-10 20:13:58.095  3079  3795 E Adjust  : Empty response string buffer
+12-10 20:13:58.096  3079  3795 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:13:59.879   522   549 D OomAdjuster: Not killing cached processes
+12-10 20:14:05.337   522   595 D OomAdjuster: Not killing cached processes
+12-10 20:14:10.311  3079  3792 V Adjust  : Package handler can send
+12-10 20:14:10.313  3079  3701 D Adjust  : Signing all the parameters
+12-10 20:14:10.317  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:151): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532053 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:14:10.325  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:152): avc:  denied  { read } for  name="drivers" dev="proc" ino=4026531854 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_tty_drivers:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:14:10.325  3079  3079 W Adjust-pool-8-t: type=1400 audit(0.0:153): avc:  denied  { read } for  name="version" dev="proc" ino=4026532032 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_version:s0 tclass=file permissive=0 app=com.example.fbmqpoc
+12-10 20:14:10.373   522   549 D OomAdjuster: Not killing cached processes
+12-10 20:14:10.491  3079  3701 V Adjust  : authorizationHeader: Signature signature="Ny3KTS01aL4BfL5bE0WHPUbRRrfqJ6vDn5cjigw/RrqgPZBTRp/UKeU0hZGvxHd/CedEKl0ibCD5RK3TE99+OrE5lJbqMCOtEt3D9RJzS0QiQjmYvnt/I7rz0c78k+xIqc4G9TDiEtWfrSKdXI8Z9GpGIZt8fzru6vjgM7qikHmdWRjzvPqoxTqL2X5TndkQzVXEYpXBRuUt0+WIF+djF5xe7bCtLDMtSmwvnSF3Dbh8MlraOr4qCMoPXkp/0YrK",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHNZTQpZARUDHRFFUgZzURU="
+12-10 20:14:10.491  3079  3701 D Adjust  : Making request to url : https://app.adjust-poc.invalid/session
+12-10 20:14:10.496  3079  3701 E Adjust  : Failed to track session. (Request failed: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname) Will retry later
+12-10 20:14:10.496  3079  3701 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:14:10.496  3079  3701 D Adjust  : Got response in PackageHandler
+12-10 20:14:10.501  3079  3701 D Adjust  : Wrote Package queue: [session, event'a4fd35', event'a4fd35', event'a4fd35', event'34vgg9']
+12-10 20:14:10.501  3079  3701 D Adjust  : Package handler wrote 5 packages
+12-10 20:14:10.501  3079  3701 D Adjust  : Finished tracking session
+12-10 20:14:10.501  3079  4400 D Adjust  : Launching SessionResponse tasks
+12-10 20:14:10.501  3079  3701 V Adjust  : Waiting for 14.4 seconds before retrying session for the 8 time
+12-10 20:14:10.501  3079  3768 V Adjust  : Attribution timer canceled
+12-10 20:14:10.502  3079  3768 V Adjust  : Attribution timer starting. Launching in 0.0 seconds
+12-10 20:14:10.502  3079  3769 V Adjust  : Attribution timer fired
+12-10 20:14:10.504  3079  3768 W Adjust  : Couldn't read connectivity type (ConnectivityService: Neither user 10192 nor current process has android.permission.ACCESS_NETWORK_STATE.)
+12-10 20:14:10.514  3079  3768 V Adjust  : Path:      attribution
+12-10 20:14:10.514  3079  3768 V Adjust  : ClientSdk: web-bridge5.8.1@android5.8.1
+12-10 20:14:10.514  3079  3768 V Adjust  : Parameters:
+12-10 20:14:10.514  3079  3768 V Adjust  : 	android_uuid     44552ff3-20dc-4ee1-b746-89114a67ec0d
+12-10 20:14:10.514  3079  3768 V Adjust  : 	api_level        34
+12-10 20:14:10.514  3079  3768 V Adjust  : 	app_token        2fm9gkqubvpc
+12-10 20:14:10.514  3079  3768 V Adjust  : 	app_version      1.0
+12-10 20:14:10.514  3079  3768 V Adjust  : 	attribution_deeplink 1
+12-10 20:14:10.514  3079  3768 V Adjust  : 	created_at       2026-12-10T20:14:10.502Z+0000
+12-10 20:14:10.514  3079  3768 V Adjust  : 	device_name      sdk_gphone64_x86_64
+12-10 20:14:10.514  3079  3768 V Adjust  : 	device_type      phone
+12-10 20:14:10.514  3079  3768 V Adjust  : 	environment      sandbox
+12-10 20:14:10.514  3079  3768 V Adjust  : 	foreground       1
+12-10 20:14:10.514  3079  3768 V Adjust  : 	gps_adid         07fbac8f-9fa5-4893-bd45-16aeb4cce9f8
+12-10 20:14:10.514  3079  3768 V Adjust  : 	gps_adid_attempt 1
+12-10 20:14:10.514  3079  3768 V Adjust  : 	gps_adid_src     service
+12-10 20:14:10.514  3079  3768 V Adjust  : 	initiated_by     sdk
+12-10 20:14:10.514  3079  3768 V Adjust  : 	needs_response_details 1
+12-10 20:14:10.514  3079  3768 V Adjust  : 	offline_mode_enabled 0
+12-10 20:14:10.514  3079  3768 V Adjust  : 	os_name          android
+12-10 20:14:10.514  3079  3768 V Adjust  : 	os_version       14
+12-10 20:14:10.514  3079  3768 V Adjust  : 	package_name     com.example.fbmqpoc
+12-10 20:14:10.514  3079  3768 V Adjust  : 	tracking_enabled 1
+12-10 20:14:10.514  3079  3768 V Adjust  : 	ui_mode          1
+12-10 20:14:10.517  3079  3795 D Adjust  : Signing all the parameters
+12-10 20:14:10.668  3079  3795 V Adjust  : authorizationHeader: Signature signature="Ny3KTS01aL4BfL5bE0WHPf+G6YldhOJtTSd9Pt05QVExItASqZk0vO5wlqTLPiMwDlUnDQ4tF9loDoi6TyklOdjPOuh8miKY4pRv1KKLV0SwwSZTUlm7pvYwI9tKntBJhnU7boWdwfeee2wNdOruULBg201hH7ViIlSW/LNRNrBPb0hIjh0jvPp/BBGK4RhnhD/Us//5Pbh760/M43DgBaP+CxZuvXryvt8JleccFwN68wuA+d0E8Vit62aCWqQB",adj_signing_id="1500000",algorithm="adj9",headers_id="11",native_version="5.8.0",adj_verification="KlcAG2cbAAsKSl1KVi0FGiJbDHMI"
+12-10 20:14:10.669  3079  3795 D Adjust  : Making request to url: https://app.adjust-poc.invalid/attribution
+12-10 20:14:10.671  3079  3795 E Adjust  : Failed to track attribution. (Connecting and reading response: java.net.UnknownHostException: Unable to resolve host "app.adjust-poc.invalid": No address associated with hostname)
+12-10 20:14:10.671  3079  3795 E Adjust  : Empty response string buffer
+12-10 20:14:10.671  3079  3795 E Adjust  : Failed with current url strategy and it will not retry
+12-10 20:14:15.452   522   595 D OomAdjuster: Not killing cached processes
+12-10 20:14:20.454   522  2243 D OomAdjuster: Not killing cached processes
+12-10 20:14:21.223  3055  3055 I MPEG4Writer: Adjust the moov start time from 39696816 us -> 39696816 us
