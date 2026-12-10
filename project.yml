@@ -1,0 +1,50 @@
+name: BridgePoC
+options:
+  bundleIdPrefix: com.example.bridgepoc
+  deploymentTarget:
+    iOS: "15.0"
+packages:
+  Adjust:
+    url: https://github.com/adjust/ios_sdk
+    exactVersion: 5.8.2
+targets:
+  ShopApp:
+    type: application
+    platform: iOS
+    sources:
+      - App
+    dependencies:
+      - package: Adjust
+        product: AdjustWebBridge
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: ShopApp
+        UILaunchStoryboardName: ""
+        PartnerURL: $(PARTNER_URL)
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.bridgepoc.shopapp
+        PARTNER_URL: "https://127.0.0.1:8443/partner.html"
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+  ShopAppUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - UITests
+    dependencies:
+      - target: ShopApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.bridgepoc.shopapp.uitests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  ShopApp:
+    build:
+      targets:
+        ShopApp: all
+        ShopAppUITests: [test]
+    test:
+      targets: [ShopAppUITests]

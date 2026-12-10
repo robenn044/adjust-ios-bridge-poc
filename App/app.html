@@ -1,0 +1,20 @@
+<!doctype html>
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopApp</title></head>
+<body style="font-family:-apple-system;padding:16px">
+<h2>Welcome to ShopApp</h2>
+<p>Trusted first-party page bundled with the app. It initialises Adjust through the web bridge (documented flow).</p>
+<p><a id="partner" href="__PARTNER_URL__">Read our partner's blog</a></p>
+<pre id="log"></pre>
+<script>
+  // Legit integration. The url strategy points at a non-resolvable domain only so that this
+  // PoC never sends traffic to Adjust's real servers; it does not affect the attack.
+  var cfg = new AdjustConfig('shopapptoken', 'sandbox');
+  cfg.setLogLevel('verbose');
+  cfg.setUrlStrategy(['adjust-poc.invalid'], true, false);
+  Adjust.initSdk(cfg);
+  var msg = 'Adjust initialised by app page';
+  if (__OPT_OUT__) { Adjust.disable(); msg += '; user opted out of tracking (Adjust.disable)'; }
+  document.getElementById('log').textContent = msg;
+</script>
+</body></html>
