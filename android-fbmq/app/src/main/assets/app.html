@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="adjust_event.js"></script>
+<script src="adjust_third_party_sharing.js"></script>
+<script src="adjust_config.js"></script>
+<script src="adjust.js"></script>
+</head><body style="font-family:sans-serif">
+<h3>App's own page (trusted, first party)</h3>
+<script>
+  // Same set-up as examples/example-app-fbpixel/AdjustExample-FbPixel.html.
+  var adjustConfig = new AdjustConfig('2fm9gkqubvpc', AdjustConfig.EnvironmentSandbox);
+  adjustConfig.setLogLevel(AdjustConfig.LogLevelVerbose);
+  adjustConfig.addFbPixelMapping('fb_mobile_search', 'g3mfiw');
+  adjustConfig.addFbPixelMapping('fb_mobile_purchase', 'a4fd35');
+  adjustConfig.setFbPixelDefaultEventToken('34vgg9');
+  // PoC only: send nothing to Adjust's real servers.
+  adjustConfig.setUrlStrategy(['adjust-poc.invalid'], true, false);
+  Adjust.initSdk(adjustConfig);
+</script>
+<p>Below: a third-party ad slot (different origin).</p>
+<iframe src="http://10.0.2.2:8001/ad.html" style="width:100%;height:300px;border:1px solid #888"></iframe>
+</body></html>

@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.example.fbmqpoc'
+    compileSdk 35
+    defaultConfig { applicationId "com.example.fbmqpoc"; minSdk 24; targetSdk 35; versionCode 1; versionName "1.0" }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+    // Unmodified, latest released Adjust Android SDK + web bridge (5.8.1) and signature lib, from Maven Central.
+    implementation 'com.adjust.sdk:adjust-android:5.8.1'
+    implementation 'com.adjust.sdk:adjust-android-webbridge:5.8.1'
+    implementation 'com.adjust.signature:adjust-android-signature:5.8.0'
+}
