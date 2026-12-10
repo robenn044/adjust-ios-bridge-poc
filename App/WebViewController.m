@@ -52,6 +52,20 @@
     NSLog(@"[ShopApp] native purchase event tracked");
 }
 
+// Logging only; the app applies no navigation policy of its own (WebKit default: allow).
+- (void)webView:(WKWebView *)webView didStartProvisionalNavigation:(WKNavigation *)navigation {
+    NSLog(@"[ShopApp] nav start %@", webView.URL);
+}
+- (void)webView:(WKWebView *)webView didFinishNavigation:(WKNavigation *)navigation {
+    NSLog(@"[ShopApp] nav finish %@", webView.URL);
+}
+- (void)webView:(WKWebView *)webView didFailProvisionalNavigation:(WKNavigation *)navigation withError:(NSError *)error {
+    NSLog(@"[ShopApp] nav provisional fail %@ %@", webView.URL, error);
+}
+- (void)webView:(WKWebView *)webView didFailNavigation:(WKNavigation *)navigation withError:(NSError *)error {
+    NSLog(@"[ShopApp] nav fail %@ %@", webView.URL, error);
+}
+
 - (void)webView:(WKWebView *)webView runJavaScriptAlertPanelWithMessage:(NSString *)message
 initiatedByFrame:(WKFrameInfo *)frame completionHandler:(void (^)(void))completionHandler {
     NSLog(@"[ShopApp] JS alert: %@", message);

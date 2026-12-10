@@ -65,7 +65,7 @@ jobs:
           TEST=testUserFlow; [ "${{ matrix.scenario }}" = "attack-optout" ] && TEST=testOptedOutUserFlow
           xcrun simctl io $UDID recordVideo --codec=h264 evidence/screen.mp4 & VPID=$!
           xcrun simctl spawn $UDID log stream --level debug --style compact \
-            --predicate 'process == "ShopApp" OR process == "MobileSafari"' > evidence/device.log 2>&1 & LPID=$!
+            --predicate 'process == "ShopApp" OR process == "MobileSafari" OR process CONTAINS "WebKit"' > evidence/device.log 2>&1 & LPID=$!
           set +e
           xcodebuild test -project BridgePoC.xcodeproj -scheme ShopApp \
             -destination "id=$UDID" -only-testing:ShopAppUITests/ShopAppUITests/$TEST \
@@ -87,7 +87,7 @@ jobs:
           open('evidence/summary.json','w').write(json.dumps(out,indent=1))
           print(json.dumps(out,indent=1))
           PY
-          grep -i "Open deep link\|Unable to open deep link\|Adjust\]" evidence/device.log | head -80 > evidence/device_adjust_excerpt.log || true
+          grep -i "Open deep link\|Unable to open deep link\|Adjust\]\|\[ShopApp\]\|NSURLErrorDomain\|trust" evidence/device.log | head -80 > evidence/device_adjust_excerpt.log || true
       - name: Print evidence to log
         if: always()
         run: |

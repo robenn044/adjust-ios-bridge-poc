@@ -16,6 +16,8 @@
     XCUIElement *link = app.webViews.links[@"Read our partner's blog"];
     XCTAssertTrue([link waitForExistenceWithTimeout:20]);
     [link tap];
+    XCTAssertTrue([app.staticTexts[@"Partner blog (third-party origin)"] waitForExistenceWithTimeout:20],
+                  @"third-party page did not load");
     sleep(15); // attacker page runs; SDK re-initialises; session response may open a URL
 
     [app activate]; // come back if the SDK opened Safari
