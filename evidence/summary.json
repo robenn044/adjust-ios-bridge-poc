@@ -1,0 +1,16 @@
+[
+ {
+  "t": "2026-12-10T20:54:59",
+  "method": "GET",
+  "path": "/pagelog?m=selftest",
+  "has_authorization_header": false,
+  "fields": {}
+ },
+ {
+  "t": "2026-12-10T21:00:14",
+  "method": "GET",
+  "path": "/pagelog?m=simulator-safari-trust-check",
+  "has_authorization_header": false,
+  "fields": {}
+ }
+]
